@@ -1,4 +1,4 @@
-**Main Mods**
+# **Main Mods**
 
 * Ad Astra
 * Amendments
@@ -41,7 +41,7 @@
 * [Let's Do] Meadow
 * [Let's Do] Vinery
 
-**QOL & Preformance & API's**
+## **QOL & Preformance & API's**
 
 * AE2 EMI 
 * Advancement Plaques
@@ -88,7 +88,7 @@
 * Villager Plus
 * OWO Lib
 
-**Create Addons**
+### **Create Addons**
 
 * Creates Crafts & Additions
 * Create Deco
